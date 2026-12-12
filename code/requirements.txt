@@ -1,0 +1,2 @@
+# Python 3.11 or later, standard library only.
+# No installation, network access or API credentials required.
